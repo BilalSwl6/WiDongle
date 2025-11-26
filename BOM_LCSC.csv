@@ -1,17 +1,19 @@
 ﻿Index,LCSC#,MPN,Manufacturer,Package,Customer #,Description,RoHS,Quantity,MOQ,Multiple,Unit Price($),Extended Price($),Product Link
-1,C3013946,ESP32-S3-WROOM-1U-N16R8,ESPRESSIF,"SMD,19.2x18mm",,"SMD,19.2x18mm RF Transceiver Modules and Modems RoHS",yes,1,1,1,5.4643,5.46,https://www.lcsc.com/product-detail/C3013946.html
-2,C89832,CC0805KKX5R6BB106,YAGEO,0805,,10V 10uF X5R ±10% 0805 Ceramic Capacitors RoHS,yes,20,20,20,0.0197,0.39,https://www.lcsc.com/product-detail/C89832.html
-3,C49678,CC0805KRX7R9BB104,YAGEO,0805,,50V 100nF X7R ±10% 0805 Ceramic Capacitors RoHS,yes,100,100,100,0.0045,0.45,https://www.lcsc.com/product-detail/C49678.html
-4,C5180250,SR05-ES,ElecSuper,SOT-143,,5A 180W@8/20us 15V 6V Unidirectional 5V SOT-143 TVS Diodes RoHS,yes,1,1,1,0.0474,0.05,https://www.lcsc.com/product-detail/C5180250.html
-5,C364564,LTST-C930TGKT,LITEON,1210,,20mA 2000mcd 525nm Emerald Green 3.2V 76mW 1210 LED Indication - Discrete RoHS,yes,5,5,5,0.1178,0.59,https://www.lcsc.com/product-detail/C364564.html
-6,C107702,RC0805FR-0722RL,YAGEO,0805,,22Ω 125mW 150V ±100ppm/℃ Thick Film Resistor ±1% 0805 Chip Resistor - Surface Mount RoHS,yes,100,100,100,0.0022,0.22,https://www.lcsc.com/product-detail/C107702.html
-7,C84376,RC0805FR-0710KL,YAGEO,0805,,125mW 10kΩ 150V ±100ppm/℃ Thick Film Resistor ±1% 0805 Chip Resistor - Surface Mount RoHS,yes,100,100,100,0.0019,0.19,https://www.lcsc.com/product-detail/C84376.html
-8,C96346,RC0805FR-07100KL,YAGEO,0805,,125mW 100kΩ 150V ±100ppm/℃ Thick Film Resistor ±1% 0805 Chip Resistor - Surface Mount RoHS,yes,100,100,100,0.0022,0.22,https://www.lcsc.com/product-detail/C96346.html
+1,C89832,CC0805KKX5R6BB106,YAGEO,0805,,10V 10uF X5R ±10% 0805 Ceramic Capacitors RoHS,yes,20,20,20,0.0197,0.39,https://www.lcsc.com/product-detail/C89832.html
+2,C51118,AP2112K-3.3TRG1,DIODES,SOT-25-5,,"Positive Fixed 3.3V SOT-25-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators RoHS",yes,5,5,5,0.1334,0.67,https://www.lcsc.com/product-detail/C51118.html
+3,C908809,SMAJ5.0CA,GOODWORK,DO-214AC(SMA),,43.5A 400W 9.2V 6.4V Bidirectional 5V DO-214AC(SMA) TVS Diodes RoHS,yes,20,20,20,0.0254,0.51,https://www.lcsc.com/product-detail/C908809.html
+4,C37208,2.54-1x6P,BOOMELE(Boom Precision Elec),"Through Hole,P=2.54mm",,"6P 1x6P Gold Brass -40℃~+105℃ Black Pin Header 2.54mm 2.5mm 6mm 3mm 1 3A Through Hole Through Hole,P=2.54mm Headers, Male Pins RoHS",yes,20,20,20,0.0321,0.64,https://www.lcsc.com/product-detail/C37208.html
+5,C2984676,500mA/24V,DOWO,1206,,24V 500mA 40A 1A 150mΩ 1206 PTC Resettable Fuses RoHS,yes,5,5,5,0.0843,0.42,https://www.lcsc.com/product-detail/C2984676.html
+6,C319178,U217-041N-4BV81,XKB Connection,SMD,,"1 4P -40℃~+85℃ Type-A SMD USB, DVI, HDMI Connector Assemblies RoHS",yes,10,10,10,0.0538,0.54,https://www.lcsc.com/product-detail/C319178.html
+7,C720477,TS-1088-AR02016,XUNPU,"SMD,4x3mm",,"Without Bracket 4mm 12V 3mm Round Button SPST 50mA SMD,4x3mm Tactile Switches RoHS",yes,10,10,10,0.0417,0.42,https://www.lcsc.com/product-detail/C720477.html
+8,C541528,CC0805JKX7R9BB105,YAGEO,0805,,50V 1uF X7R ±5% 0805 Ceramic Capacitors RoHS,yes,50,50,50,0.0192,0.96,https://www.lcsc.com/product-detail/C541528.html
 9,C137558,RC0805FR-07270RL,YAGEO,0805,,270Ω 125mW 150V ±100ppm/℃ Thick Film Resistor ±1% 0805 Chip Resistor - Surface Mount RoHS,yes,100,100,100,0.0022,0.22,https://www.lcsc.com/product-detail/C137558.html
-10,C541528,CC0805JKX7R9BB105,YAGEO,0805,,50V 1uF X7R ±5% 0805 Ceramic Capacitors RoHS,yes,50,50,50,0.0192,0.96,https://www.lcsc.com/product-detail/C541528.html
-11,C720477,TS-1088-AR02016,XUNPU,"SMD,4x3mm",,"Without Bracket 4mm 12V 3mm Round Button SPST 50mA SMD,4x3mm Tactile Switches RoHS",yes,10,10,10,0.0417,0.42,https://www.lcsc.com/product-detail/C720477.html
-12,C319178,U217-041N-4BV81,XKB Connection,SMD,,"1 4P -40℃~+85℃ Type-A SMD USB, DVI, HDMI Connector Assemblies RoHS",yes,10,10,10,0.0538,0.54,https://www.lcsc.com/product-detail/C319178.html
-13,C2984676,500mA/24V,DOWO,1206,,24V 500mA 40A 1A 150mΩ 1206 PTC Resettable Fuses RoHS,yes,5,5,5,0.0843,0.42,https://www.lcsc.com/product-detail/C2984676.html
-14,C37208,2.54-1x6P,BOOMELE(Boom Precision Elec),"Through Hole,P=2.54mm",,"6P 1x6P Gold Brass -40℃~+105℃ Black Pin Header 2.54mm 2.5mm 6mm 3mm 1 3A Through Hole Through Hole,P=2.54mm Headers, Male Pins RoHS",yes,20,20,20,0.0321,0.64,https://www.lcsc.com/product-detail/C37208.html
-15,C908809,SMAJ5.0CA,GOODWORK,DO-214AC(SMA),,43.5A 400W 9.2V 6.4V Bidirectional 5V DO-214AC(SMA) TVS Diodes RoHS,yes,20,20,20,0.0253,0.51,https://www.lcsc.com/product-detail/C908809.html
-16,C51118,AP2112K-3.3TRG1,DIODES,SOT-25-5,,"Positive Fixed 3.3V SOT-25-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators RoHS",yes,5,5,5,0.1334,0.67,https://www.lcsc.com/product-detail/C51118.html
+10,C96346,RC0805FR-07100KL,YAGEO,0805,,125mW 100kΩ 150V ±100ppm/℃ Thick Film Resistor ±1% 0805 Chip Resistor - Surface Mount RoHS,yes,100,100,100,0.0022,0.22,https://www.lcsc.com/product-detail/C96346.html
+11,C84376,RC0805FR-0710KL,YAGEO,0805,,125mW 10kΩ 150V ±100ppm/℃ Thick Film Resistor ±1% 0805 Chip Resistor - Surface Mount RoHS,yes,100,100,100,0.0019,0.19,https://www.lcsc.com/product-detail/C84376.html
+12,C107702,RC0805FR-0722RL,YAGEO,0805,,22Ω 125mW 150V ±100ppm/℃ Thick Film Resistor ±1% 0805 Chip Resistor - Surface Mount RoHS,yes,100,100,100,0.0022,0.22,https://www.lcsc.com/product-detail/C107702.html
+13,C364564,LTST-C930TGKT,LITEON,1210,,20mA 2000mcd 525nm Emerald Green 3.2V 76mW 1210 LED Indication - Discrete RoHS,yes,5,5,5,0.1179,0.59,https://www.lcsc.com/product-detail/C364564.html
+14,C5180250,SR05-ES,ElecSuper,SOT-143,,5A 180W@8/20us 15V 6V Unidirectional 5V SOT-143 TVS Diodes RoHS,yes,1,1,1,0.0474,0.05,https://www.lcsc.com/product-detail/C5180250.html
+15,C49678,CC0805KRX7R9BB104,YAGEO,0805,,50V 100nF X7R ±10% 0805 Ceramic Capacitors RoHS,yes,100,100,100,0.0045,0.45,https://www.lcsc.com/product-detail/C49678.html
+16,C3013946,ESP32-S3-WROOM-1U-N16R8,ESPRESSIF,"SMD,19.2x18mm",,"SMD,19.2x18mm RF Transceiver Modules and Modems RoHS",yes,1,1,1,5.4643,5.46,https://www.lcsc.com/product-detail/C3013946.html
+17,C454911,TX2400-JKD-20,ZIISOR,-,,Rubber Ducky Antenna 5dBi 100MHz 2.4GHz 20W RF Antennas RoHS,yes,1,1,1,0.6811,0.68,https://www.lcsc.com/product-detail/C454911.html
+18,C22467635,ACA-RFSMA-K TO IPEX1 001,MyAntenna,-,,10cm IPEX to SMA Gen 1 Gas Sensor RoHS,yes,1,1,1,0.8539,0.85,https://www.lcsc.com/product-detail/C22467635.html
